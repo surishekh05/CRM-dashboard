@@ -64,22 +64,12 @@ Seeded database with 500+ dummy leads
 Username: admin
 Password: admin123
 
-### Environment Variables
-## Backend (backend/.env)
-PORT=5000
-MONGO_URI=your_mongodb_atlas_connection_string
-
-## Frontend (frontend/.env)
-VITE_API_BASE_URL=http://localhost:5000/api
-
-## Database Seeding (Dummy Leads)
-
-To seed 500 dummy leads:
+### Database Seeding (Dummy Leads)
+## To seed 500 dummy leads:
 
 cd backend
 npm install
 node seed/seedLeads.js
-
 
 This will populate the database with randomly generated leads.
 
