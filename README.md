@@ -67,19 +67,19 @@ Password: admin123
 ### Database Seeding (Dummy Leads)
 ## To seed 500 dummy leads:
 
-cd backend
-npm install
-node seed/seedLeads.js
+``` cd backend ```
+```npm install ```
+```node seed/seedLeads.js ```
 
 This will populate the database with randomly generated leads.
 
 ### Run Locally
 ## Backend
-cd backend
-npm install
-npm run dev
+```cd backend```
+```npm install```
+```npm run dev```
 
 ## Frontend
-cd frontend
-npm install
-npm run dev
+```cd frontend```
+```npm install```
+```npm run dev```
